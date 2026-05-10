@@ -1,0 +1,48 @@
+# Build output
+build/
+CMakeFiles/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Qt Creator
+*.pro.user
+*.autosave
+
+# Compiled objects
+*.o
+*.obj
+*.moc
+*.rcc
+*.qm
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Libraries
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Packaging artifacts
+_CPack_Packages/
+install/
+
+# OS junk
+.DS_Store
+Thumbs.db
